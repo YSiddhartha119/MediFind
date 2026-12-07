@@ -1,0 +1,42 @@
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java / Spring Boot outputs
+backend/target/
+**/target/
+*.class
+*.jar
+
+# React dependencies and generated builds
+frontend/node_modules/
+**/node_modules/
+frontend/build/
+**/build/
+**/.cache/
+
+# Python virtual environments, caches, OCR runs and local logs
+**/.venv/
+**/__pycache__/
+**/temp/
+*.py[cod]
+*.log
+hs_err_pid*.log
+
+# Local environment and application configuration (do not commit real secrets)
+frontend/.env
+**/.env
+**/.env.*
+!**/.env.example
+backend/src/main/resources/application.properties
+**/application.properties
+!**/application.properties.example
+
+# Uploaded documents and local runtime data
+backend/uploads/
+**/uploads/
+ocr-service/final_invoice.json
+frontend/src/test_write.txt
